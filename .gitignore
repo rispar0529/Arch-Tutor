@@ -1,0 +1,61 @@
+# =========================
+# Node.js (bridge-server & frontend)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+
+# =========================
+# Next.js (frontend)
+# =========================
+.next/
+out/
+build/
+.tsbuildinfo
+
+# =========================
+# C++ / CMake (core-engine)
+# =========================
+# Ignore the entire build directory inside core-engine
+core-engine/build/
+
+# Ignore general compiled files if they leak out
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.exe
+*.out
+*.app
+
+# Ignore general CMake artifacts if generated outside the build folder
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# =========================
+# Environment Variables & Secrets
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# OS & Editor Files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
